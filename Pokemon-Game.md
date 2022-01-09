@@ -6,5 +6,7 @@
 
 🔶 Video:
 
+Click to open:
+
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/BmOO_1agmbc/0.jpg)](http://www.youtube.com/watch?v=BmOO_1agmbc "Video")
 
